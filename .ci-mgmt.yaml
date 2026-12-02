@@ -1,4 +1,6 @@
 provider: aws-apigateway
+nugetTrustedPublishing: true
+pypiTrustedPublishing: true
 aws: true
 major-version: 3
 template: generic
