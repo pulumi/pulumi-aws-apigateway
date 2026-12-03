@@ -310,7 +310,11 @@ public final class TargetArgs extends com.pulumi.resources.ResourceArgs {
          * 
          * @return builder
          * 
+         * @deprecated
+         * This property has a constant value, which is set automatically.
+         * 
          */
+        @Deprecated /* This property has a constant value, which is set automatically. */
         public Builder httpMethod(@Nullable Output<String> httpMethod) {
             $.httpMethod = httpMethod;
             return this;
@@ -321,7 +325,11 @@ public final class TargetArgs extends com.pulumi.resources.ResourceArgs {
          * 
          * @return builder
          * 
+         * @deprecated
+         * This property has a constant value, which is set automatically.
+         * 
          */
+        @Deprecated /* This property has a constant value, which is set automatically. */
         public Builder httpMethod(String httpMethod) {
             return httpMethod(Output.of(httpMethod));
         }
@@ -502,7 +510,7 @@ public final class TargetArgs extends com.pulumi.resources.ResourceArgs {
         }
 
         public TargetArgs build() {
-            $.httpMethod = Codegen.stringProp("httpMethod").output().arg($.httpMethod).getNullable();
+            $.httpMethod = Codegen.stringProp("httpMethod").output().arg($.httpMethod).def("ANY").getNullable();
             if ($.type == null) {
                 throw new MissingRequiredPropertyException("TargetArgs", "type");
             }
