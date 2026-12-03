@@ -571,7 +571,7 @@ export function createAPI(
       name,
       {
         restApiId: restAPI.id,
-        policy: restApiArgs.policy,
+        policy: restApiArgs.policy as pulumi.Input<string>,
       },
       { parent }
     );
@@ -715,7 +715,7 @@ function createSwaggerSpec(
   apikeySource: APIKeySource | undefined,
   binaryMediaTypesList: string[],
   bucketOrArgs: aws.s3.Bucket | aws.s3.BucketArgs | undefined,
-  tags: pulumi.Input<{ [key: string]: pulumi.Input<string> }> | undefined
+  tags: pulumi.Input<{ [key: string]: pulumi.Input<string> } | undefined>
 ) {
   // Default API Key source to "HEADER"
   apikeySource = apikeySource || "HEADER";
@@ -1268,7 +1268,7 @@ function addStaticRouteToSwaggerSpec(
   swagger: SwaggerSpec,
   route: StaticRoute,
   bucket: aws.s3.Bucket,
-  tags: pulumi.Input<{ [key: string]: pulumi.Input<string> }> | undefined
+  tags: pulumi.Input<{ [key: string]: pulumi.Input<string> } | undefined>
 ) {
   checkRoute(parent, route, "localPath");
 
