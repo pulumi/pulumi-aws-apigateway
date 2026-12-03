@@ -310,11 +310,7 @@ public final class TargetArgs extends com.pulumi.resources.ResourceArgs {
          * 
          * @return builder
          * 
-         * @deprecated
-         * This property has a constant value, which is set automatically.
-         * 
          */
-        @Deprecated /* This property has a constant value, which is set automatically. */
         public Builder httpMethod(@Nullable Output<String> httpMethod) {
             $.httpMethod = httpMethod;
             return this;
@@ -325,11 +321,7 @@ public final class TargetArgs extends com.pulumi.resources.ResourceArgs {
          * 
          * @return builder
          * 
-         * @deprecated
-         * This property has a constant value, which is set automatically.
-         * 
          */
-        @Deprecated /* This property has a constant value, which is set automatically. */
         public Builder httpMethod(String httpMethod) {
             return httpMethod(Output.of(httpMethod));
         }
