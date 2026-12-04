@@ -179,7 +179,7 @@ jobs:
         # The publisher installs its own Node.js; this step only writes the npm registry config.
         registry-url: https://registry.npmjs.org
     - name: Publish Node.js SDK
-      uses: pulumi/pulumi-package-publisher@v0.2.0
+      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
       with:
         sdk: nodejs
         version: ${{ inputs.version }}
@@ -229,7 +229,7 @@ jobs:
         cache: false
         install_args: vfox:version-fox/vfox-dotnet
     - name: Publish .NET SDK
-      uses: pulumi/pulumi-package-publisher@v0.2.0
+      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
       with:
         sdk: dotnet
         version: ${{ inputs.version }}
@@ -279,7 +279,7 @@ jobs:
         cache: false
         install_args: python
     - name: Publish Python SDK
-      uses: pulumi/pulumi-package-publisher@v0.2.0
+      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
       with:
         sdk: python
         version: ${{ inputs.version }}
@@ -332,7 +332,7 @@ jobs:
         # Gradle comes from the publisher's gradle-build-action.
         install_args: java
     - name: Publish Java SDK
-      uses: pulumi/pulumi-package-publisher@v0.2.0
+      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
       with:
         sdk: java
         version: ${{ inputs.version }}
