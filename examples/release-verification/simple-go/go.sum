@@ -170,10 +170,10 @@ github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231 h1:vkHw5I/plNdTr435
 github.com/pulumi/appdash v0.0.0-20231130102222-75f619a67231/go.mod h1:murToZ2N9hNJzewjHBgfFdXhZKjY3z5cYC1VXk+lbFE=
 github.com/pulumi/pulumi-aws-apigateway/sdk/v3 v3.0.0 h1:ZKYT7rcOIsuxFxk1csd95tjdhplLgIJWYaT1qcIJS0k=
 github.com/pulumi/pulumi-aws-apigateway/sdk/v3 v3.0.0/go.mod h1:2FrjVmQnoYkhec1JNQH9RENYP/ciXXfH3kUlIGa41qg=
-github.com/pulumi/pulumi-aws/sdk/v7 v7.55.0 h1:Y4298KjPEe/8eIctEqMLmPuOluWp4NNeUF0Gf+RkIoQ=
-github.com/pulumi/pulumi-aws/sdk/v7 v7.55.0/go.mod h1:KYttMyRXXTvk/DO4D07yJb3dFzsmloqqUPoaJ1Ocl/Y=
-github.com/pulumi/pulumi-cloud-sdk/go v1.20261203.0 h1:oGsbHGgQcY1yl5fIaxTwdaq0aDCZBJp0/rYBYOc4HOA=
-github.com/pulumi/pulumi-cloud-sdk/go v1.20261203.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
+github.com/pulumi/pulumi-aws/sdk/v7 v7.56.0 h1:MVjvYSyhy9UBhxKWrn4dc/PlRFVKwt3VXCnK8xJpi7Q=
+github.com/pulumi/pulumi-aws/sdk/v7 v7.56.0/go.mod h1:eC8LknfoKsmHq26TqNFu2JLQbyGESESwvxrPPzHWJ+s=
+github.com/pulumi/pulumi-cloud-sdk/go v1.20261207.0 h1:/mhIxDUVugpxUStpBGyxfvUTHEUWaK+deQd6n3cleZU=
+github.com/pulumi/pulumi-cloud-sdk/go v1.20261207.0/go.mod h1:aMwd3130zrFnJzpXi0X+Jd9DidPGT2I5zwGOhqqQ/GA=
 github.com/pulumi/pulumi/sdk/v3 v3.279.0 h1:m9kWGlr/vIzYsJqGahBVw/se6Wobru8xjBeOpP9k9Yo=
 github.com/pulumi/pulumi/sdk/v3 v3.279.0/go.mod h1:Hv5HOcBS2lpdiTZCn+cWsx0rbpUre8LJBvdXYLhr/BA=
 github.com/rivo/uniseg v0.4.7 h1:WUdvkW8uEhrYfLC4ZzdpI2ztxP1I582+49Oc5Mq64VQ=
