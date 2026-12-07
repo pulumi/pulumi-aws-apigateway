@@ -377,10 +377,10 @@
   resolved "https://registry.yarnpkg.com/@protobufjs/utf8/-/utf8-1.1.1.tgz#eaee5900122c110a3dbcb728c0597014a2621774"
   integrity sha512-oOAWABowe8EAbMyWKM0tYDKi8Yaox52D+HWZhAIJqQXbqe0xI/GV7FhLWqlEKreMkfDjshR5FKgi3mnle0h6Eg==
 
-"@pulumi/aws@7.55.0":
-  version "7.55.0"
-  resolved "https://registry.yarnpkg.com/@pulumi/aws/-/aws-7.55.0.tgz#9d9ac3118ff054fe92b56aeb5774a907915d9ea4"
-  integrity sha512-lrCwgPGi6o10FR70UZrtvAkqYi9mgoK72z77iStfntHK1V+MH+R3+ZhlWMjpriKwtRADlffUwnmp6bQsNpSa4w==
+"@pulumi/aws@7.56.0":
+  version "7.56.0"
+  resolved "https://registry.yarnpkg.com/@pulumi/aws/-/aws-7.56.0.tgz#b5ff44f65982ba6a34cf490b0dae3ea4f495e744"
+  integrity sha512-0JsVslEueltfw1iHX2FwotXu6oztixQj8Ohg0aWuDL4xrTOlM2fBz5YCh5BRGBQXy1cTZ0kuiUykxAGxkmpG+w==
   dependencies:
     "@pulumi/pulumi" "^3.269.0"
     mime "^2.0.0"
