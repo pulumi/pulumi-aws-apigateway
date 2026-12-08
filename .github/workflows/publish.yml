@@ -85,7 +85,7 @@ jobs:
     - name: Install project dependencies
       run: mise deps install
     - name: Configure AWS Credentials
-      uses: aws-actions/configure-aws-credentials@45666896f5d8e0f10ae255413f3a4cdd03bdc8f5 # v6.3.1
+      uses: aws-actions/configure-aws-credentials@dc15517bef6b1d2dbba9c6871a971c61ecfbc08e # v6.3.2
       with:
         aws-access-key-id: ${{ steps.esc-secrets.outputs.AWS_ACCESS_KEY_ID }}
         aws-region: us-east-2
@@ -130,7 +130,7 @@ jobs:
     - name: Upload Provider Binaries
       run: aws s3 cp dist s3://get.pulumi.com/releases/plugins/ --recursive
     - name: Create GH Release
-      uses: softprops/action-gh-release@8a0cd651e5b2365bd640854a3fa5dfc70e4875f3 # v3
+      uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
       if: inputs.isPrerelease == false
       with:
         tag_name: v${{ inputs.version }}
@@ -197,7 +197,7 @@ jobs:
         registry-url: https://registry.npmjs.org
     - name: Publish SDKs
       if: inputs.skipJavaSdk == false
-      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
+      uses: pulumi/pulumi-package-publisher@v0.2.0
       with:
         sdk: all
         version: ${{ inputs.version }}
@@ -216,7 +216,7 @@ jobs:
         NUGET_PUBLISH_KEY: ${{ steps.esc-secrets.outputs.NUGET_PUBLISH_KEY }}
     - name: Publish SDKs (except Java)
       if: inputs.skipJavaSdk == true
-      uses: pulumi/pulumi-package-publisher@e47e5774883636d95e2f0eadcd8a8c4522b7d328 # v0.2.0
+      uses: pulumi/pulumi-package-publisher@v0.2.0
       with:
         sdk: all,!java
         version: ${{ inputs.version }}
