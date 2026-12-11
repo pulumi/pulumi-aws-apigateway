@@ -3,7 +3,7 @@ module github.com/pulumi/pulumi-aws-apigateway/provider/v3
 go 1.26.6
 
 require (
-	github.com/pulumi/providertest v0.8.0
+	github.com/pulumi/providertest v0.9.0
 	github.com/pulumi/pulumi/pkg/v3 v3.280.0
 	github.com/spf13/cobra v1.10.2
 	github.com/stretchr/testify v1.12.1
