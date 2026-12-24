@@ -385,10 +385,10 @@
     "@pulumi/pulumi" "^3.269.0"
     mime "^2.0.0"
 
-"@pulumi/pulumi@3.282.0", "@pulumi/pulumi@^3.269.0":
-  version "3.282.0"
-  resolved "https://registry.yarnpkg.com/@pulumi/pulumi/-/pulumi-3.282.0.tgz#f511c4aa1aeb3ee24213508aad7b3da2c2de198a"
-  integrity sha512-RE9CYuOLB7dcOL5qxHf2Ji8+xPp5DMfF7hGCSiZG29IVysYRij0fGzbmjqGf2Ckf4ZkTaknEgRzB81ErOAWI2Q==
+"@pulumi/pulumi@3.283.0", "@pulumi/pulumi@^3.269.0":
+  version "3.283.0"
+  resolved "https://registry.yarnpkg.com/@pulumi/pulumi/-/pulumi-3.283.0.tgz#ae6170c0447f2117fc6789261dc6d08a042c0a9d"
+  integrity sha512-AZZvc4MjSS2YoMpROdXl8nt5qYaFzZ39IMLMXMD5srLivckuS2LgQUIysgfqDs1t1scgtDRHGaAjLfvt3ZslXw==
   dependencies:
     "@grpc/grpc-js" "^1.10.1"
     "@logdna/tail-file" "^2.0.6"
